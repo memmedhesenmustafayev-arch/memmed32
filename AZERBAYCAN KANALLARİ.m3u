@@ -1,0 +1,55 @@
+#EXTM3U
+#EXTINF:12,IDMAN TV
+#EXTVLCOPT:network-caching=1000
+https://str.yodacdn.net/idmantele/tracks-v2a1/mono.ts.m3u8?token=eyJpcCI6IjIxMi40Ny4xMzIuMTA5IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTA5LjAuMC4wIFNhZmFyaS81MzcuMzYiLCJleHAiOjE3NjUxNDIyNjMsImp0aSI6IjEzYjBiZDA1ZWMxYTU3ZWQifQ%3D%3D.u2D4U%2FwYNnDSOALajTuEtArJHunNsxvwd4pysDwe4dc%3D
+#EXTINF:12,AZ TV
+#EXTVLCOPT:network-caching=1000
+https://str.yodacdn.net/azertv/tracks-v2a1/mono.ts.m3u8?token=eyJpcCI6IjIxMi40Ny4xMzIuMTA5IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTA5LjAuMC4wIFNhZmFyaS81MzcuMzYiLCJleHAiOjE3NjUxNDIzNTYsImp0aSI6ImU4NjQzZTc4MjBkMmNmODMifQ%3D%3D.EJt%2F4zbU4BiypF0oKEwzIBdMvL6hwS19VjKfwCHmLVo%3D
+#EXTINF:12,MEDENIYYET TV
+#EXTVLCOPT:network-caching=1000
+https://str.yodacdn.net/medeniyyettele/tracks-v2a1/mono.ts.m3u8?token=eyJpcCI6IjIxMi40Ny4xMzIuMTA5IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTA5LjAuMC4wIFNhZmFyaS81MzcuMzYiLCJleHAiOjE3NjUxNDI0NjgsImp0aSI6IjQ5N2ViNTRhNGI3NmU4ZjcifQ%3D%3D.5ege7ffFNgzAdEJ0Utr5VOYWKFQpHsg6mToe+j+L1GQ%3D
+#EXTINF:29,CBC SPORT
+#EXTVLCOPT:network-caching=1000
+https://mn-nl.mncdn.com/cbcsports_live/cbcsports/chunklist.m3u8
+#EXTINF:20,Ictimai HD
+#EXTVLCOPT:network-caching=1000
+https://live.itv.az/itv.m3u8?bandwidth=1700&shift=0
+#EXTINF:45,BAKU TV
+#EXTVLCOPT:network-caching=1000
+https://rtmp.baku.tv/hls/bakutv_720p.m3u8
+#EXTINF:20,ARB TV
+#EXTVLCOPT:network-caching=1000
+https://mydo.canlitvplayer.com/arbhd.m3u8?bandwidth=6096&e=1765226114&playlistlength=5&shift=0&sid=coder_62&token=2ba38fe1d010bd64b9e3382506ec4721&user=37076
+#EXTINF:20,MUZ TV
+#EXTVLCOPT:network-caching=1000
+https://mydo.canlitvplayer.com/mtvazerbaycan.m3u8?bandwidth=6096&e=1765226191&playlistlength=5&shift=0&sid=coder_51&token=72c12ea79fad83b59ece19612aed1a61&user=37076
+#EXTINF:0,XEZER TV
+#EXTVLCOPT:network-caching=1000
+https://mydo.canlitvplayer.com/xazer.m3u8?bandwidth=796&e=1765226282&playlistlength=5&shift=0&sid=coder_53&token=ad76a64df503e0adf015dc0fb327c094&user=37076
+#EXTINF:20,ARB 24 TV
+#EXTVLCOPT:network-caching=1000
+https://mydo.canlitvplayer.com/arb24.m3u8?bandwidth=796&e=1765226328&playlistlength=5&shift=0&sid=coder_51&token=7db5e4ef5d7ad04a6e7f93a901bd9639&user=37076
+#EXTINF:20,SPACE TV
+#EXTVLCOPT:network-caching=1000
+https://mydo.canlitvplayer.com/space.m3u8?bandwidth=6096&e=1765226400&playlistlength=5&shift=0&sid=coder_75&token=178e6a9285da917bfe065dd443f0141a&user=37076
+#EXTINF:12,AZAD AZERBAYCAN TV
+#EXTVLCOPT:network-caching=1000
+https://stream.atv.az/WebRTCAppEE/streams/780339739845112514894920.m3u8
+#EXTINF:50,KANAL S TV
+#EXTVLCOPT:network-caching=1000
+https://mydo.canlitvplayer.com/kanals.m3u8?bandwidth=796&e=1765226541&playlistlength=5&shift=0&sid=coder_57&token=508e4202fd040095476440c5653932ad&user=37076
+#EXTINF:20,DUNYA TV
+#EXTVLCOPT:network-caching=1000
+https://mydo.canlitvplayer.com/dunya.m3u8?bandwidth=796&e=1765226617&playlistlength=5&shift=0&sid=coder_53&token=a1c1764580122431f8dabcb41a9ae0b9&user=37076
+#EXTINF:20,CBC TV
+#EXTVLCOPT:network-caching=1000
+https://mydo.canlitvplayer.com/cbcaz.m3u8?bandwidth=796&e=1765226664&playlistlength=5&shift=0&sid=coder_52&token=841a473eb45cb201098b83f569896369&user=37076
+#EXTINF:20,REAL TV
+#EXTVLCOPT:network-caching=1000
+https://mydo.canlitvplayer.com/real.m3u8?bandwidth=796&e=1765226794&playlistlength=5&shift=0&sid=coder_79&token=5940baa5d0340de430c233ba20a7ff92&user=37076
+#EXTINF:20,ARB GUNES
+#EXTVLCOPT:network-caching=1000
+https://mydo.canlitvplayer.com/arbgunes.m3u8?bandwidth=796&e=1765226904&playlistlength=5&shift=0&sid=coder_52&token=f4854f4ccc92ceb5fb3f9473db61c9ad&user=37076
+#EXTINF:64,GUNAZ TV
+#EXTVLCOPT:network-caching=1000
+https://gunazsrs.2meet.az/live/livestream.m3u8
